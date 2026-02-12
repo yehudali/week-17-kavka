@@ -14,6 +14,7 @@ def delivery_report(err, msg):
     else:
         print(f"V Delivered {msg.value().decode('utf-8')}")
         print(f"V to {msg.topic()} : partition {msg.partition()} : at offset {msg.offset()}")
+        
 def insert_data_to_kafa(data:str):
     topic:str = "data"
     bin_user_data = data.encode()
